@@ -73,11 +73,15 @@ Its primary goals are:
 The primary focus of MFM is machines that are runnable<sup>3</sup>. However we share both full and runnable
 only Data Sets.
 
+***
+
 <sup>1</sup> Machine is the current MAME term for a Game or System
 
 <sup>2</sup> Playset is a subset of MAME resources; ROMs, CHDs and Extras, for a list of machines
 
 <sup>3</sup> Runnable here is defined by Machine being marked Good or Imperfect by the MAME developers
+
+***
 
 MFM **does not** audit or manage ROMs/CHDs/Extras in any way except for the intended copying a
 subset of runnable machines to a different location. It does not validate those files. Use a ROM
@@ -140,7 +144,11 @@ Use the MFM.bat or MFM.sh<sup>4</sup> file provided. These will run without edit
 system variables set you will need to edit your .bat or .sh to point to the Java executable. See editing
 startup scripts.
 
+***
+
 <sup>4</sup> Unix users need to execute "chmod +x MFM.sh" first
+
+***
 
 
 ****From Previous MFM****
@@ -280,7 +288,7 @@ the copying of individual software from lists. That capability will be added in 
 **Scanning**
 
 When MFM scans (**Resources_ → _Scan Resources_), it catalogs all of the files in the roots of
-your ROMs, CHDs, and Extras sets. <color=red>Every time you update or change your sets you must rescan.</color> This
+your ROMs, CHDs, and Extras sets. Every time you update or change your sets you must rescan. This
 data is stored in **(MFM Root)/Settings/Resources_cache.ser**
 
 
@@ -290,7 +298,7 @@ When you select **Resources** → _Copy Resources_, MFM looks up resources in th
 **Resources_cache.ser** for each machine in the selected list. It copies them to the corresponding folder
 in your playset directory.
 
-<color=red>It is important to keep your sets 'clean'.</color> MFM utilizes naming conventions to identify and copy
+It is important to keep your sets 'clean'. MFM utilizes naming conventions to identify and copy
 resources. ROMs and CHDs by filename, and Extras by zip or folder name plus filename. If there are
 naming collisions in your sets, duplicate names, MFM resource copying behavior is not guaranteed.
 
