@@ -73,13 +73,15 @@ Its primary goals are:
 The primary focus of MFM is machines that are runnable<sup>3</sup>. However we share both full and runnable
 only Data Sets.
 
-* <sup>1</sup> Machine is the current MAME term for a Game or System
-* <sup>2</sup> Playset is a subset of MAME resources; ROMs, CHDs and Extras, for a list of machines
-* <sup>3</sup> Runnable here is defined by Machine being marked Good or Imperfect by the MAME developers
+<sup>1</sup> Machine is the current MAME term for a Game or System
+
+<sup>2</sup> Playset is a subset of MAME resources; ROMs, CHDs and Extras, for a list of machines
+
+<sup>3</sup> Runnable here is defined by Machine being marked Good or Imperfect by the MAME developers
 
 MFM **does not** audit or manage ROMs/CHDs/Extras in any way except for the intended copying a
 subset of runnable machines to a different location. It does not validate those files. Use a ROM
-Manager (such as [http://mamedev.emulab.it/clrmamepro Clrmamepro] , [http://www.romvault.com/ RomVault] or [https://github.com/optyfr/JRomManager JRomManager) to validate/fix your sets.
+Manager (such as [clrmamepro](http://mamedev.emulab.it/clrmamepro), [RomVault](http://www.romvault.com/) or [JRomManager](https://github.com/optyfr/JRomManager) to validate/fix your sets.
 
 MFM will run MAME for you if you have your MAME properly setup and configured. This is a
 limited feature providing basics such as running a machine or running and recording a machine. MFM
@@ -87,6 +89,7 @@ limited feature providing basics such as running a machine or running and record
 
 
 ***Prerequisites***
+
 Java 8 or higher installed. Java 10 recommended. In September 2018, Java 11.
 
 At least one set of: MAME ROMs, CHDs, Software List ROMs or Software List CHDs.
@@ -102,6 +105,7 @@ Tested Operating Systems:
 * Mac OS X El Capitan
 
 ****RAM Memory****
+
 Minimum System RAM for the JVM (Java Virtual Machine) will vary based on many factors.
 For simple 'out of the box' usage you need at least 1 GB although 2 GB is recommended. Parsing
 MAME (see Advanced Usage) requires 4+ GB. With Data Sets the most recent MAME versions,
@@ -110,6 +114,7 @@ MAME (see Advanced Usage) requires 4+ GB. With Data Sets the most recent MAME ve
 For 32-bit Java your maximum RAM for the JVM is approximately 1280 to 1536 MB.
 
 ****Screen Size****
+
 1280 x 1024 is the smallest screen size that MFM supports. However note that if you use the
 large or very large fonts some things will not show completely at that resolution.
 
@@ -117,12 +122,14 @@ large or very large fonts some things will not show completely at that resolutio
 
 
 ***Installation***
+
 File MFM <version>.zip
 
 Unzip all contents into a folder. Recommended is to give MFM its own folder.
 
 
 **Get Data Sets**
+
 Download one or more Data Sets from the site where you obtained MFM. These are placed into
 <MFM Root>/Data folder. MFM automatically searches that folder.
 
@@ -137,12 +144,14 @@ startup scripts.
 
 
 ****From Previous MFM****
+
 If you have a previous MFM you can copy over your playlists.
 
 Copy file **MFM_Playlists.xml** from your old MFM to your new **<MFM Root>/Settings** folder.
 
 
 ***First Run***
+
 A settings windows will open. Image contains example entries as if filled out by you. Left-click
 twice on the edit box to launch the File Chooser. Any path you can traverse in the File Chooser can be
 used.
@@ -172,6 +181,7 @@ If you have more than one Data Set you will then be prompted to select a Data Se
 
 
 ***User Interface***
+
 There are two basic modes: Full and List Only.
 
 Below is a screenshot of Full mode with MAME XML in the left hand panel.
@@ -211,6 +221,7 @@ but not recommended, to run the latest All sets in this configuration with 1,280
 **Categories** – if no categories are selected, MFM does not filter categories
 
 **Controls** – if no controls are selected, MFM does not filter controls
+
 _Any_ → Machine has at least one of the selected Controls
 _All_ → Machine has all the selected controls
 _Exact_ → Machine has exactly the selected controls
@@ -248,6 +259,7 @@ Drop down selects a list to:
 * − Subtract this list from the current Working List
 
 ***Software Lists***
+
 With 0.9.5 MFM now supports MAME Software Lists. As the name implies, these are lists of
 software for MAME: Computers, Game Consoles, and Handhelds. Note MFM 0.9.5 does not support
 the copying of individual software from lists. That capability will be added in the next release.
@@ -267,6 +279,7 @@ data is stored in **<MFM Root>/Settings/Resources_cache.ser**
 
 
 **Copying**
+
 When you select **Resources** → _Copy Resources_, MFM looks up resources in the
 **Resources_cache.ser** for each machine in the selected list. It copies them to the corresponding folder
 in your playset directory.
@@ -279,7 +292,6 @@ naming collisions in your sets, duplicate names, MFM resource copying behavior i
 ***Command Line Options***
 
 <s>-all Include non runnable machines in lists (only applies when you parse MAME)</s>
-
 Moved to UI see Parse MAME → All or Parse MAME → Runnable
 
 -list list only view
