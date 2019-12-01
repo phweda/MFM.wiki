@@ -59,34 +59,34 @@ Multi-select to add to or remove from a Working List. Add a list to the current 
 ![](https://github.com/phweda/MFM/blob/master/Images/MFM%20UI%200.9.5-5%20List%20Editor.png)
 
 
-==Introduction==
+***Introduction
 
 MAME File Manager (MFM) is a desktop application for creating lists of Games and Systems,
 and extracting sets of MAME ROMs, CHDs, and Extras to another location from complete or larger
 sets. As of June 2018 the total of MAME resources is 3.0 TB+! MFM helps you create smaller sets.
 
 Its primary goals are:
-• Display all available information for each Machine<sup>1</sup>
-• Filter machines to create lists
-• Create Playsets<sup>2</sup> from lists
+* Display all available information for each Machine<sup>1</sup>
+* Filter machines to create lists
+* Create Playsets<sup>2</sup> from lists
 
 The primary focus of MFM is machines that are runnable<sup>3</sup>. However we share both full and runnable
 only Data Sets.
 
-<sup>1</sup> Machine is the current MAME term for a Game or System
-<sup>2</sup> Playset is a subset of MAME resources; ROMs, CHDs and Extras, for a list of machines
-<sup>3</sup> Runnable here is defined by Machine being marked Good or Imperfect by the MAME developers
+* <sup>1</sup> Machine is the current MAME term for a Game or System
+* <sup>2</sup> Playset is a subset of MAME resources; ROMs, CHDs and Extras, for a list of machines
+* <sup>3</sup> Runnable here is defined by Machine being marked Good or Imperfect by the MAME developers
 
-MFM '''does not''' audit or manage ROMs/CHDs/Extras in any way except for the intended copying a
+MFM **does not** audit or manage ROMs/CHDs/Extras in any way except for the intended copying a
 subset of runnable machines to a different location. It does not validate those files. Use a ROM
 Manager (such as [http://mamedev.emulab.it/clrmamepro Clrmamepro] , [http://www.romvault.com/ RomVault] or [https://github.com/optyfr/JRomManager JRomManager) to validate/fix your sets.
 
 MFM will run MAME for you if you have your MAME properly setup and configured. This is a
 limited feature providing basics such as running a machine or running and recording a machine. MFM
-'''does not''' seek to be a full MAME frontend.
+**does not** seek to be a full MAME frontend.
 
 
-==Prerequisites==
+***Prerequisites
 Java 8 or higher installed. Java 10 recommended. In September 2018, Java 11.
 
 At least one set of: MAME ROMs, CHDs, Software List ROMs or Software List CHDs.
@@ -101,7 +101,7 @@ Tested Operating Systems:
 * Linux Ubuntu 16.10
 * Mac OS X El Capitan
 
-===RAM Memory===
+****RAM Memory****
 Minimum System RAM for the JVM (Java Virtual Machine) will vary based on many factors.
 For simple 'out of the box' usage you need at least 1 GB although 2 GB is recommended. Parsing
 MAME (see Advanced Usage) requires 4+ GB. With Data Sets the most recent MAME versions,
@@ -109,20 +109,20 @@ MAME (see Advanced Usage) requires 4+ GB. With Data Sets the most recent MAME ve
 
 For 32-bit Java your maximum RAM for the JVM is approximately 1280 to 1536 MB.
 
-===Screen Size===
+****Screen Size****
 1280 x 1024 is the smallest screen size that MFM supports. However note that if you use the
 large or very large fonts some things will not show completely at that resolution.
 
 1600 x 1024 or larger is recommended.
 
 
-==Installation==
+***Installation***
 File MFM <version>.zip
 
 Unzip all contents into a folder. Recommended is to give MFM its own folder.
 
 
-'''Get Data Sets'''
+**Get Data Sets**
 Download one or more Data Sets from the site where you obtained MFM. These are placed into
 <MFM Root>/Data folder. MFM automatically searches that folder.
 
@@ -136,13 +136,13 @@ startup scripts.
 <sup>4</sup> Unix users need to execute "chmod +x MFM.sh" first
 
 
-===From Previous MFM===
+****From Previous MFM****
 If you have a previous MFM you can copy over your playlists.
 
-Copy file '''MFM_Playlists.xml''' from your old MFM to your new '''<MFM Root>/Settings''' folder.
+Copy file **MFM_Playlists.xml** from your old MFM to your new **<MFM Root>/Settings** folder.
 
 
-==First Run==
+***First Run***
 A settings windows will open. Image contains example entries as if filled out by you. Left-click
 twice on the edit box to launch the File Chooser. Any path you can traverse in the File Chooser can be
 used.
@@ -171,7 +171,7 @@ If you have more than one Data Set you will then be prompted to select a Data Se
 ![MFM Pick a data set2](https://github.com/phweda/MFM/blob/master/Images/Pick a data set2.jpg)
 
 
-==User Interface==
+***User Interface***
 There are two basic modes: Full and List Only.
 
 Below is a screenshot of Full mode with MAME XML in the left hand panel.
@@ -185,13 +185,13 @@ Below is a screenshot of Full mode with an ALL data set loaded.
 
 ![MFM 0.85](https://github.com/phweda/MFM/blob/master/Images/MFM 0.85.jpg)
 
-When you load an All data set or parse MAME for all machines, those marked as ''preliminary'' (not
+When you load an All data set or parse MAME for all machines, those marked as _preliminary_ (not
 runnable), will be highlighted in red. Preliminary machines only appear in the: All, Arcade, BIOS,
 Devices, Systems(MESS), and Languages lists.
 
 
 
-===List only mode===
+****List only mode****
 
 ![MFM list only](https://github.com/phweda/MFM/blob/master/Images/MFM list only.jpg)
 
@@ -201,32 +201,32 @@ but not recommended, to run the latest All sets in this configuration with 1,280
 ![MFM list only2](https://github.com/phweda/MFM/blob/master/Images/MFM list only2.jpg)
 
 
-==List builder==
+***List builder***
 
 ![MFM UI ListBuilder 0.9](https://github.com/phweda/MFM/blob/master/Images/MFM UI ListBuilder 0.9.jpg)
 
 
-'''Set Base List''' – Select one of your lists to filter. Default is the built-in Runnable (All) list.
+**Set Base List** – Select one of your lists to filter. Default is the built-in Runnable (All) list.
 
-'''Categories''' – if no categories are selected, MFM does not filter categories
+**Categories** – if no categories are selected, MFM does not filter categories
 
-'''Controls''' – if no controls are selected, MFM does not filter controls
-''Any'' → Machine has at least one of the selected Controls
-''All'' → Machine has all the selected controls
-''Exact'' → Machine has exactly the selected controls
+**Controls** – if no controls are selected, MFM does not filter controls
+_Any_ → Machine has at least one of the selected Controls
+_All_ → Machine has all the selected controls
+_Exact_ → Machine has exactly the selected controls
 
 Make your selections, enter a List Name, and press the Create List button. If the list generated has one
 or more entries, it will be created and displayed in the main view.
 
-'''Save List to File''' – Saves selected list to a text file in the '''<MFM Root>/Lists''' directory. File name is
-'''<List Name><Data Version>.txt'''
+**Save List to File** – Saves selected list to a text file in the **<MFM Root>/Lists** directory. File name is
+**<List Name><Data Version>.txt**
 
-'''Import List''' – Imports list from a text file
+**Import List** – Imports list from a text file
 
 <s>Diff Lists</s> – Removed feature; see List Editor
 
 
-==List Editor==
+***List Editor***
 List Editor provides manual editing and List combination capabilities.
 
 ![MFM UI ListEditor 0.9-1](https://github.com/phweda/MFM/blob/master/Images/MFM UI ListEditor 0.9-1.jpg)
@@ -247,7 +247,7 @@ Drop down selects a list to:
 * ∩ Intersection (machines in both) of this list with current Working List entries
 * − Subtract this list from the current Working List
 
-==Software Lists==
+***Software Lists***
 With 0.9.5 MFM now supports MAME Software Lists. As the name implies, these are lists of
 software for MAME: Computers, Game Consoles, and Handhelds. Note MFM 0.9.5 does not support
 the copying of individual software from lists. That capability will be added in the next release.
@@ -257,18 +257,18 @@ the copying of individual software from lists. That capability will be added in 
 ![MFM UI 0.9.5-4 (segacd SoftwareList)](https://github.com/phweda/MFM/blob/master/Images/MFM UI 0.9.5-4 (segacd SoftwareList).jpg)
 
 
-==Resources==
+***Resources***
 
-'''Scanning'''
+**Scanning**
 
-When MFM scans ('''Resources'' → ''Scan Resources''), it catalogs all of the files in the roots of
+When MFM scans (**Resources_ → _Scan Resources_), it catalogs all of the files in the roots of
 your ROMs, CHDs, and Extras sets. <color=red>Every time you update or change your sets you must rescan.</color> This
-data is stored in '''<MFM Root>/Settings/Resources_cache.ser'''
+data is stored in **<MFM Root>/Settings/Resources_cache.ser**
 
 
-'''Copying'''
-When you select '''Resources''' → ''Copy Resources'', MFM looks up resources in the
-'''Resources_cache.ser''' for each machine in the selected list. It copies them to the corresponding folder
+**Copying**
+When you select **Resources** → _Copy Resources_, MFM looks up resources in the
+**Resources_cache.ser** for each machine in the selected list. It copies them to the corresponding folder
 in your playset directory.
 
 <color=red>It is important to keep your sets 'clean'.</color> MFM utilizes naming conventions to identify and copy
@@ -276,7 +276,7 @@ resources. ROMs and CHDs by filename, and Extras by zip or folder name plus file
 naming collisions in your sets, duplicate names, MFM resource copying behavior is not guaranteed.
 
 
-==Command Line Options==
+***Command Line Options***
 
 <s>-all Include non runnable machines in lists (only applies when you parse MAME)</s>
 
