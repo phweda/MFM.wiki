@@ -59,7 +59,7 @@ Multi-select to add to or remove from a Working List. Add a list to the current 
 ![](https://github.com/phweda/MFM/blob/master/Images/MFM%20UI%200.9.5-5%20List%20Editor.png)
 
 
-***Introduction
+***Introduction***
 
 MAME File Manager (MFM) is a desktop application for creating lists of Games and Systems,
 and extracting sets of MAME ROMs, CHDs, and Extras to another location from complete or larger
@@ -86,7 +86,7 @@ limited feature providing basics such as running a machine or running and record
 **does not** seek to be a full MAME frontend.
 
 
-***Prerequisites
+***Prerequisites***
 Java 8 or higher installed. Java 10 recommended. In September 2018, Java 11.
 
 At least one set of: MAME ROMs, CHDs, Software List ROMs or Software List CHDs.
