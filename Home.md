@@ -147,7 +147,7 @@ startup scripts.
 
 If you have a previous MFM you can copy over your playlists.
 
-Copy file **MFM_Playlists.xml** from your old MFM to your new **<MFM Root>/Settings** folder.
+Copy file **MFM_Playlists.xml** from your old MFM to your new **(MFM Root)/Settings** folder.
 
 
 ***First Run***
@@ -223,7 +223,9 @@ but not recommended, to run the latest All sets in this configuration with 1,280
 **Controls** – if no controls are selected, MFM does not filter controls
 
 _Any_ → Machine has at least one of the selected Controls
+
 _All_ → Machine has all the selected controls
+
 _Exact_ → Machine has exactly the selected controls
 
 Make your selections, enter a List Name, and press the Create List button. If the list generated has one
@@ -254,9 +256,13 @@ Multi-select ( Ctrl then click entries with left mouse button) to add or remove 
 Working List.
 
 Drop down selects a list to:
-* U Add this list to the current Working List
-* ∩ Intersection (machines in both) of this list with current Working List entries
-* − Subtract this list from the current Working List
+
+U Add this list to the current Working List
+
+∩ Intersection (machines in both) of this list with current Working List entries
+
+− Subtract this list from the current Working List
+
 
 ***Software Lists***
 
