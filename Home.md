@@ -123,7 +123,7 @@ large or very large fonts some things will not show completely at that resolutio
 
 ***Installation***
 
-File MFM <version>.zip
+File MFM (version).zip
 
 Unzip all contents into a folder. Recommended is to give MFM its own folder.
 
@@ -131,7 +131,7 @@ Unzip all contents into a folder. Recommended is to give MFM its own folder.
 **Get Data Sets**
 
 Download one or more Data Sets from the site where you obtained MFM. These are placed into
-<MFM Root>/Data folder. MFM automatically searches that folder.
+(MFM Root)/Data folder. MFM automatically searches that folder.
 
 If Java system variables are set in your OS (standard Java x64 installation) MFM is ready to run.
 Exception is if you are on 32-bit Java, you must edit the startup script.
@@ -231,8 +231,8 @@ _Exact_ → Machine has exactly the selected controls
 Make your selections, enter a List Name, and press the Create List button. If the list generated has one
 or more entries, it will be created and displayed in the main view.
 
-**Save List to File** – Saves selected list to a text file in the **<MFM Root>/Lists** directory. File name is
-**<List Name><Data Version>.txt**
+**Save List to File** – Saves selected list to a text file in the **(MFM Root)/Lists** directory. File name is
+**(List Name)(Data Version).txt**
 
 **Import List** – Imports list from a text file
 
@@ -281,7 +281,7 @@ the copying of individual software from lists. That capability will be added in 
 
 When MFM scans (**Resources_ → _Scan Resources_), it catalogs all of the files in the roots of
 your ROMs, CHDs, and Extras sets. <color=red>Every time you update or change your sets you must rescan.</color> This
-data is stored in **<MFM Root>/Settings/Resources_cache.ser**
+data is stored in **(MFM Root)/Settings/Resources_cache.ser**
 
 
 **Copying**
