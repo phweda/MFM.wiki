@@ -4,8 +4,9 @@ MFM is a desktop application for creating lists and extracting play sets of MAME
 
 Basic front end capability to run MAME.
 
-Advanced usage to parse MAME to generate version specific Data Sets. Any MAME version or derivative that exposes -listXML.
-Requires minimum 5+ GB RAM for JVM to parse complete newest (0.210) MAME.
+Advanced usage to parse MAME to generate version specific Data Sets. Any MAME version or derivative that exposes -listXML. Current chekd in code and next release include a -listinfo parser. This addition allows for the automation of creating Data Sets back to MAME 0.34.
+
+Requires minimum 5+ GB RAM for JVM to parse complete newest (0.225) MAME.
 
 Requires Java.
 
