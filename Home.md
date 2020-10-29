@@ -4,7 +4,7 @@ MFM is a desktop application for creating lists and extracting play sets of MAME
 
 Basic front end capability to run MAME.
 
-Advanced usage to parse MAME to generate version specific Data Sets. Any MAME version or derivative that exposes -listXML. Current chekd in code and next release include a -listinfo parser. This addition allows for the automation of creating Data Sets back to MAME 0.34.
+Advanced usage to parse MAME to generate version specific Data Sets. Any MAME version or derivative that exposes -listXML. Current checkd in code and next release include a -listinfo parser. This addition allows for the automation of creating Data Sets back to MAME 0.34.
 
 Requires minimum 5+ GB RAM for JVM to parse complete newest (0.225) MAME.
 
@@ -59,38 +59,6 @@ Multi-select to add to or remove from a Working List. Add a list to the current 
 
 ![](https://github.com/phweda/MFM/blob/master/Images/MFM%20UI%200.9.5-5%20List%20Editor.png)
 
-
-***Introduction***
-
-MAME File Manager (MFM) is a desktop application for creating lists of Games and Systems,
-and extracting sets of MAME ROMs, CHDs, and Extras to another location from complete or larger
-sets. As of June 2018 the total of MAME resources is 3.0 TB+! MFM helps you create smaller sets.
-
-Its primary goals are:
-* Display all available information for each Machine<sup>1</sup>
-* Filter machines to create lists
-* Create Playsets<sup>2</sup> from lists
-
-The primary focus of MFM is machines that are runnable<sup>3</sup>. However we share both full and runnable
-only Data Sets.
-
-***
-
-<sup>1</sup> Machine is the current MAME term for a Game or System
-
-<sup>2</sup> Playset is a subset of MAME resources; ROMs, CHDs and Extras, for a list of machines
-
-<sup>3</sup> Runnable here is defined by Machine being marked Good or Imperfect by the MAME developers
-
-***
-
-MFM **does not** audit or manage ROMs/CHDs/Extras in any way except for the intended copying a
-subset of runnable machines to a different location. It does not validate those files. Use a ROM
-Manager (such as [clrmamepro](http://mamedev.emulab.it/clrmamepro), [RomVault](http://www.romvault.com/) or [JRomManager](https://github.com/optyfr/JRomManager) to validate/fix your sets.
-
-MFM will run MAME for you if you have your MAME properly setup and configured. This is a
-limited feature providing basics such as running a machine or running and recording a machine. MFM
-**does not** seek to be a full MAME frontend.
 
 
 ***Prerequisites***
